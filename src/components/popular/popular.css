@@ -1,0 +1,55 @@
+.popular_h1{
+    text-align: center;
+}.offer_banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  padding: 2rem;
+  background-color: #f9f7f1; /* light background color */
+  border-radius: 10px;       /* optional rounded corners for the banner */
+}
+
+.offer-right {
+  flex: 1;
+}
+
+.offer-left {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.offer-left img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.offer-right h1 {
+  margin: 0 0 1rem;
+  font-size: 3rem; /* bigger size */
+  font-weight: bold;
+  color: #333;
+}
+
+.offer-right p {
+  margin: 0 0 1.5rem;
+  color: #666;
+  font-size: 1.2rem;
+}
+
+.offer-right button {
+  padding: 0.75rem 1.75rem;
+  font-size: 1.1rem;
+  cursor: pointer;
+  background-color: #ffb74d;  /* light orange */
+  color: white;
+  border: none;
+  border-radius: 25px;       /* rounded corners */
+  transition: background-color 0.3s ease;
+}
+
+.offer-right button:hover {
+  background-color: #ffa726;  /* slightly darker orange on hover */
+}

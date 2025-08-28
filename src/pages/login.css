@@ -1,0 +1,151 @@
+/* auth.css */
+
+ 
+.auth-container {
+  width: 55%;
+  margin:0 auto;
+  padding: 20px;
+   
+}
+.auth-box {
+  background: #E7FFE5;
+  backdrop-filter: blur(25px);
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+  padding: 30px;
+  color: #2f4f2f; /* dark green for readable text */
+  text-align: center;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+.auth-box h2 {
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.auth-form input {
+  padding: 12px;
+  margin: 10px 0;
+   border: none;
+  border-bottom: 2px solid #a4d4a2;
+   
+  border-radius: 8px;
+  outline: none;
+  font-size: 16px;
+  background: rgba(255, 255, 255, 0.6);
+  color: #2e4e2e; /* readable dark green text */
+  font-weight: 600;
+}
+
+.auth-form input::placeholder {
+  color: #888; /* light grey for contrast */
+}
+
+.auth-button {
+  background-color: #E7FFE5;
+  color: #2f4f2f;
+  padding: 12px;
+  border: 2px solid #a4d4a2;
+  border-radius: 8px;
+  margin-top: 15px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 600;
+}
+
+.auth-button:hover {
+  background-color: #c9f7c8;
+  border-color: #8dcf8b;
+}
+
+.forgot-link {
+  text-align: right;
+  margin-top: 5px;
+}
+
+.forgot-link a {
+  font-size: 0.9rem;
+  color: #4d7c4d;
+  text-decoration: none;
+}
+
+.forgot-link a:hover {
+  text-decoration: underline;
+}
+
+.toggle-text {
+  margin-top: 20px;
+  font-size: 0.95rem;
+  color: #2f4f2f;
+}
+
+.toggle-text span {
+  color: #559955;
+  cursor: pointer;
+  text-decoration: underline;
+  font-weight: 600;
+}
+
+/* Success message */
+.success {
+  position: fixed;
+  top: 95px;
+  right: 50px;
+  background-color: #4BB543; /* Green */
+  color: white;
+  padding: 12px 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  font-weight: 500;
+  z-index: 1000;
+  animation: slideIn 0.3s ease-out, fadeOut 0.5s ease-in 3s forwards;
+}
+
+.error{
+  position: fixed;
+  top: 95px;
+  right: 50px;
+  background-color: #9c1313; /* Green */
+  color: white;
+  padding: 12px 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  font-weight: 500;
+  z-index: 1000;
+  animation: slideIn 0.3s ease-out, fadeOut 0.5s ease-in 3s forwards;
+}
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeOut {
+  to {
+    opacity: 0;
+    transform: translateX(30px);
+  }
+}

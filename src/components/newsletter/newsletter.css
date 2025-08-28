@@ -1,0 +1,55 @@
+.newsletter {
+  padding: 2.5rem;
+  background-color: #f2f2f2; /* neutral light grey */
+  text-align: center;
+  border-radius: 12px;
+ 
+  margin: 3rem auto;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.newsletter_title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #ad4b00; /* dark charcoal */
+  margin-bottom: 0.5rem;
+}
+
+.newsletter_description {
+  font-size: 1.1rem;
+  color: #555; /* medium grey */
+  margin-bottom: 1.5rem;
+}
+
+.newsletter_form {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.newsletter_input {
+  padding: 0.75rem 1rem;
+  width: 60%;
+  max-width: 320px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  background-color: #fff;
+  color: #333;
+}
+
+.newsletter_button {
+  padding: 0.75rem 1.5rem;
+  background-color: #3f51b5; /* calm blue */
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.newsletter_button:hover {
+  background-color: #303f9f; /* deeper blue on hover */
+}

@@ -1,0 +1,64 @@
+.footer {
+  padding: 2rem;
+  background-color: #f8f8f8;
+  text-align: center;
+}
+
+.footer ul {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.footer ul li {
+  font-size: 1rem;
+  color: #333;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.footer ul li:hover {
+  color: #3f51b5; /* hover color (blue) */
+}
+
+.footer_imgs {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin: 2.2rem 0;
+}
+
+.footer_imgs img {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+  cursor: pointer;
+  transition: opacity 0.3s;
+}
+
+.footer_imgs img:hover {
+  opacity: 0.7;
+}
+
+.footer hr {
+  margin: 1rem auto;
+  width: 80%;
+  border-color: #ddd;
+}
+
+.footer p {
+  font-size: 0.9rem;
+  color: #888;
+}
+
+.f-img {
+  width: 120px;   
+  height: auto;   
+  object-fit: contain;  
+  display: block;  
+  margin: 0 auto 1rem;  
+}

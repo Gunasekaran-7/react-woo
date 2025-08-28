@@ -1,0 +1,126 @@
+ @media (max-width: 600px) {
+  .item {
+    flex: 0 1 100%;
+  }
+}
+ .shopcategory-products {
+  padding: 20px;
+  background-color: #f9f9f9; /* light background to separate section */
+  border-radius: 8px;
+}
+
+.whole_grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 columns */
+  gap: 20px;
+}
+
+.item {
+  background: #fff;
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+  border-radius: 6px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.item img {
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+  object-fit: cover;
+}
+
+.item p {
+  margin: 10px 0 5px;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.item_prices {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  font-size: 0.9rem;
+}
+
+.item_new_price {
+  color: #e63946; /* accent color */
+  font-weight: bold;
+}
+
+.item_old_price {
+  color: #999;
+  text-decoration: line-through;
+}
+
+
+.shopcategory-topbar {
+  display: flex;
+  justify-content: space-between; /* Moves count to left and sort to right */
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.shopcategory-count {
+  font-size: 16px;
+  color: #333;
+}
+
+.shopcategory-sort {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border: 1px solid #ccc; /* Add border */
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.shopcategory-sort img {
+  width: 12px;
+  height: 12px;
+}
+
+
+
+/* new div css */
+.sort-options {
+  background: #fff;
+  border: 1px solid #ccc;
+  padding: 10px;
+  width: 200px;
+  position: absolute;
+  z-index: 10;
+}
+.sort-options div {
+  padding: 5px 0;
+  cursor: pointer;
+}
+.sort-options div:hover {
+  background: #f2f2f2;
+}
+
+.shopcategory-sort-options {
+  overflow: hidden;
+  max-height: 0;
+  transition: max-height 0.4s ease;
+  margin-top: 0;
+  margin-bottom: 0;
+  padding: 0 15px;
+  border: 1px solid transparent;
+  background-color: transparent;
+}
+
+.shopcategory-sort-options.open {
+  max-height: 200px; /* adjust based on your content height */
+  margin: 10px 0;
+  padding: 15px;
+  border: 1px solid #ccc;
+  background-color: #fff;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  transition: max-height 0.4s ease, margin 0.4s ease, padding 0.4s ease, border 0.4s ease, background-color 0.4s ease;
+}
+
+
+

@@ -1,0 +1,44 @@
+.collection {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 equal columns */
+  gap: 1.5rem;
+  padding: 2rem;
+  background-color: #f9f9f9; /* optional */
+}
+
+.collection_text {
+  grid-column: 1 / -1; /* spans all 4 columns */
+  font-size: 2rem;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.collection_item {
+  background: #fff;
+  padding: 1rem;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.collection_item img {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+.prices {
+  margin-top: 0.5rem;
+  font-size: 1.1rem;
+}
+
+.new_price {
+  color: green;
+  font-weight: bold;
+  margin-right: 0.5rem;
+}
+
+.old_price {
+  color: #999;
+}

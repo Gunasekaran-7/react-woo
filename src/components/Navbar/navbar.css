@@ -1,0 +1,177 @@
+/* navbar.css */
+
+.navbar {
+  display: flex;
+  align-items: center;
+  gap:15%;
+  padding: 0 2rem;
+  height: 80px;
+  background-color: #fff; /* Change as needed */
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+.nav-log {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav-log img {
+  width: 130px;
+  height: auto;
+}
+
+.nav-text {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #333;
+}
+
+.nav-menu {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+  padding: 0px;
+  height: 11px;
+}
+
+.nav-menu li {
+  cursor: pointer;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+
+.nav-menu li:hover {
+  color: #007BFF;
+}
+
+.nav-login-cart {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.nav-login-cart button {
+  padding: 8px 16px;
+  border: 2px solid #199e5c;
+  background-color: rgb(252, 252, 252);  
+  color: white;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+.trolly {
+  width: 80px!important;
+  height: auto;
+  cursor: pointer;
+}
+.nav-menu hr{
+    border:none;
+    width:80%;
+    height:3px;
+    border-radius: 10px;
+    background-color: #ff4141;
+}
+
+.nav-cart-count {
+    width: 22px;
+    height: 22px;            
+    background-color: red;    
+    color: white;             
+    font-size: 14px;       
+    font-weight: bold;
+    border-radius: 38%;      
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;      
+    top: 2%;                
+    right: 15%;                 
+}
+
+/* Existing navbar.css code above remains unchanged */
+
+/* Responsive styles */
+@media (max-width: 1024px) {
+  /* Tablet view adjustments */
+  .navbar {
+    gap: 5%;
+    padding: 0 1rem;
+    height: 70px;
+  }
+
+  .nav-log img {
+    width: 100px; /* smaller logo */
+  }
+
+  .nav-text {
+    font-size: 1.2rem;
+  }
+
+  .nav-menu {
+    gap: 1rem;
+  }
+
+  .nav-menu li {
+    font-size: 0.9rem;
+  }
+
+  .nav-login-cart button {
+    padding: 6px 12px;
+    font-size: 0.9rem;
+  }
+
+  .trolly {
+    width: 60px !important;
+  }
+}
+
+@media (max-width: 600px) {
+  /* Mobile view adjustments */
+  .navbar {
+    gap: 1rem;
+    height: auto;
+    padding: 1rem;
+  }
+
+  .nav-log {
+    gap: 8px;
+  }
+
+  .nav-log img {
+    width: 80px;
+  }
+
+  .nav-text {
+    font-size: 1rem;
+  }
+
+  .nav-menu {
+    flex-wrap: wrap;
+    gap: 1rem;
+    width: 100%;
+    justify-content: space-around;
+  }
+
+  .nav-menu li {
+    font-size: 0.85rem;
+  }
+
+  .nav-login-cart {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .nav-login-cart button {
+    padding: 6px 10px;
+    font-size: 0.85rem;
+  }
+
+  .trolly {
+    width: 50px !important;
+  }
+}

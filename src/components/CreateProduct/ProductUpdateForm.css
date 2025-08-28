@@ -1,0 +1,188 @@
+/* Container */
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+}
+
+/* Form Section */
+.form-section {
+  margin-bottom: 40px;
+  background: #fff;
+  padding: 20px 25px; /* reduced padding */
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.3s ease;
+}
+
+.form-section:hover {
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.15);
+}
+
+/* Grid layout for form fields */
+.product-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* two equal columns */
+  gap: 16px 24px; /* row gap 16px, column gap 24px */
+  align-items: start;
+}
+
+/* Make textarea and checkbox group span full width */
+.product-form textarea,
+.product-form h3,
+.product-form > label:nth-last-child(-n+4) { /* last 4 labels: category + button + image + checkbox */
+  grid-column: 1 / -1; /* span both columns */
+}
+
+/* Labels styling */
+.product-form .form-label {
+  display: flex;
+  flex-direction: column;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #222;
+}
+
+/* Inputs & Textareas */
+.form-input,
+.form-textarea,
+.form-file {
+  margin-top: 6px;
+  padding: 10px 12px;
+  font-size: 0.95rem;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  font-family: inherit;
+  transition: border-color 0.3s ease;
+}
+
+.form-input:focus,
+.form-textarea:focus,
+.form-file:focus {
+  border-color: #0077cc;
+  outline: none;
+  box-shadow: 0 0 8px rgba(0, 119, 204, 0.3);
+}
+
+/* Category checkboxes container */
+.product-form h3 {
+  margin-top: 10px;
+  margin-bottom: 8px;
+  font-weight: 700;
+  color: #0077cc;
+  font-size: 1rem;
+}
+
+/* Checkbox labels inside category */
+.product-form label[style] {
+  font-weight: 500;
+  font-size: 0.9rem;
+  color: #444;
+}
+
+/* Selected category display */
+.product-form > div {
+  grid-column: 1 / -1;
+  margin-top: 8px;
+  font-weight: 600;
+  color: #333;
+}
+
+/* Button */
+.form-submit-btn {
+  grid-column: 1 / -1;
+  margin-top: 20px;
+  padding: 12px 26px;
+  background: linear-gradient(135deg, #0066cc, #004a99);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 1.05rem;
+  letter-spacing: 0.03em;
+  box-shadow: 0 6px 12px rgba(0, 102, 204, 0.4);
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-submit-btn:hover {
+  background: linear-gradient(135deg, #004a99, #003366);
+  box-shadow: 0 8px 16px rgba(0, 74, 153, 0.6);
+}
+
+/* Products Section */
+.products-section .heading {
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+  border-bottom: 2px solid #0077cc;
+  padding-bottom: 8px;
+  font-weight: 700;
+  color: #005fa3;
+}
+
+/* Products List */
+.product-list {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+/* Product Item */
+.product-item {
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 10px;
+  background: white;
+  box-shadow: 0 1px 7px rgba(0,0,0,0.08);
+  text-align: center;
+  transition: box-shadow 0.3s ease;
+}
+
+.product-item:hover {
+  box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+.product-image {
+  max-width: 100%;
+  height: 150px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+
+.product-name {
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #222;
+}
+
+.product-text {
+  font-size: 0.9rem;
+  color: #555;
+  margin-bottom: 12px;
+}
+
+.product-price strong {
+  color: #0077cc;
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.product-price del {
+  color: #999;
+  margin-left: 8px;
+}
+.h6 {
+  font-size: 1.2rem;         /* Slightly larger than default */
+  font-weight: 600;          /* Semi-bold */
+  color: #004a99;            /* Strong blue tone */
+  margin-bottom: 16px;       /* Space below heading */
+  text-transform: uppercase; /* Optional: Makes it stand out */
+  letter-spacing: 0.5px;     /* Slight spacing for a modern feel */
+  border-left: 4px solid #0077cc;
+  padding-left: 10px;
+}

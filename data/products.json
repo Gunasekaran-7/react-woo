@@ -1,0 +1,337 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Classy Striped Flutter Sleeve Blouse",
+      "category": "women",
+      "image": "product_1.png",
+      "new_price": 40,
+      "old_price": 80.5,
+      "text": "A classy striped blouse with flutter sleeves and an overlap collar that adds a modern feminine charm."
+    },
+    {
+      "id": "2",
+      "name": "Elegant Peplum Hem Striped Blouse",
+      "category": "women",
+      "image": "product_2.png",
+      "new_price": 55,
+      "old_price": 100.5,
+      "text": "Designed for elegance, this blouse blends delicate stripes with a flattering peplum hem for a refined look."
+    },
+    {
+      "id": "3",
+      "name": "Sophisticated Flutter Sleeve Work Blouse",
+      "category": "women",
+      "image": "product_3.png",
+      "new_price": 60,
+      "old_price": 100.5,
+      "text": "This flutter sleeve blouse brings out soft sophistication, ideal for work or casual dinners."
+    },
+    {
+      "id": "4",
+      "name": "Graceful Overlap Collar Peplum Blouse",
+      "category": "women",
+      "image": "product_4.png",
+      "new_price": 100,
+      "old_price": 150,
+      "text": "Make a graceful statement with this flowy peplum blouse featuring a stylish overlap collar."
+    },
+    {
+      "id": "5",
+      "name": "Chic Striped Peplum Sleeve Blouse",
+      "category": "women",
+      "image": "product_5.png",
+      "new_price": 675,
+      "old_price": 1700.5,
+      "text": "Turn heads with this peplum hem blouse, combining chic stripes and delicate sleeve detail."
+    },
+    {
+      "id": "6",
+      "name": "Comfort Fit Flutter Sleeve Blouse",
+      "category": "women",
+      "image": "product_6.png",
+      "new_price": 985,
+      "old_price": 1880.5,
+      "text": "This blouse is where fashion meets comfort, complete with flutter sleeves and elegant tailoring."
+    },
+    {
+      "id": "7",
+      "name": "Ultra-Flattering Feminine Sleeve Blouse",
+      "category": "women",
+      "image": "product_7.png",
+      "new_price": 885,
+      "old_price": 1700.5,
+      "text": "An ultra-flattering silhouette with soft fabric and feminine sleeves for everyday elegance."
+    },
+    {
+      "id": "8",
+      "name": "Versatile Striped Blouse for Office & Brunch",
+      "category": "women",
+      "image": "product_8.png",
+      "new_price": 1200,
+      "old_price": 2000.5,
+      "text": "A versatile striped blouse perfect for both brunch dates and office meetings."
+    },
+    {
+      "id": "9",
+      "name": "Elegant Light and Flattering Blouse",
+      "category": "women",
+      "image": "product_9.png",
+      "new_price": 885,
+      "old_price": 1000.5,
+      "text": "Elegant, light, and flattering — this blouse is a wardrobe staple for modern women."
+    },
+    {
+      "id": "10",
+      "name": "Detailed Craftsmanship Classy Blouse",
+      "category": "women",
+      "image": "product_10.png",
+      "new_price": 80,
+      "old_price": 190.5,
+      "text": "Designed with attention to detail, this blouse adds effortless class to your outfit."
+    },
+    {
+      "id": "11",
+      "name": "Breezy Soft Striped Flutter Sleeve Blouse",
+      "category": "women",
+      "image": "product_11.png",
+      "new_price": 460,
+      "old_price": 800.5,
+      "text": "Soft stripes and fluttering sleeves give this blouse a breezy, feminine vibe."
+    },
+    {
+      "id": "12",
+      "name": "Romantic Flowing Structured Peplum Blouse",
+      "category": "women",
+      "image": "product_12.png",
+      "new_price": 499,
+      "old_price": 1000.5,
+      "text": "Add a romantic touch to your daywear with this flowing, structured peplum blouse."
+    },
+    {
+      "id": "13",
+      "name": "Sleek Green Full-Zip Bomber Jacket",
+      "category": "men",
+      "image": "product_13.png",
+      "new_price": 65,
+      "old_price": 170.5,
+      "text": "This sleek green bomber jacket offers a modern zip-up design and a bold, confident vibe."
+    },
+    {
+      "id": "14",
+      "name": "Sharp Fit Durable Zip Bomber Jacket",
+      "category": "men",
+      "image": "product_14.png",
+      "new_price": 50,
+      "old_price": 100.5,
+      "text": "With a sharp fit and durable zip, this jacket balances street style with comfort."
+    },
+    {
+      "id": "15",
+      "name": "Minimal Eye-Catching Cold-Weather Bomber",
+      "category": "men",
+      "image": "product_15.png",
+      "new_price": 425,
+      "old_price": 750.5,
+      "text": "Stay on-trend with this minimal yet eye-catching bomber designed for cold-weather layering."
+    },
+    {
+      "id": "16",
+      "name": "Casual Attitude Green Slim Fit Bomber",
+      "category": "men",
+      "image": "product_16.png",
+      "new_price": 945,
+      "old_price": 1100.5,
+      "text": "A go-to piece for any casual look, this green jacket adds attitude and versatility."
+    },
+    {
+      "id": "17",
+      "name": "Full-Zip Everyday Cool Bomber Jacket",
+      "category": "men",
+      "image": "product_17.png",
+      "new_price": 1000,
+      "old_price": 1200.5,
+      "text": "Featuring a full-zip design and clean finish, this jacket is built for everyday cool."
+    },
+    {
+      "id": "18",
+      "name": "Structured Transitional Weather Bomber",
+      "category": "men",
+      "image": "product_18.png",
+      "new_price": 95,
+      "old_price": 190.5,
+      "text": "Upgrade your outerwear with this structured bomber, ideal for transitional weather."
+    },
+    {
+      "id": "19",
+      "name": "Sleek Warm Style Essential Bomber",
+      "category": "men",
+      "image": "product_19.png",
+      "new_price": 85,
+      "old_price": 120.5,
+      "text": "A wardrobe essential — sleek, warm, and crafted to complement your style."
+    },
+    {
+      "id": "20",
+      "name": "Motion-Ready Functional Zippered Jacket",
+      "category": "men",
+      "image": "product_20.png",
+      "new_price": 175,
+      "old_price": 250.5,
+      "text": "Designed for motion and edge, this zippered jacket keeps things fresh and functional."
+    },
+    {
+      "id": "21",
+      "name": "Slim Fit Layering Bomber Jacket",
+      "category": "men",
+      "image": "product_21.png",
+      "new_price": 250,
+      "old_price": 500.5,
+      "text": "Cut for a slim fit, this bomber is built for layering over tees or hoodies effortlessly."
+    },
+    {
+      "id": "22",
+      "name": "Rugged Charm Green Bomber Jacket",
+      "category": "men",
+      "image": "product_22.png",
+      "new_price": 550,
+      "old_price": 1200.5,
+      "text": "Channel rugged charm with this green bomber, finished with clean lines and a secure zip."
+    },
+    {
+      "id": "23",
+      "name": "Sporty Stylish Fitted Bomber",
+      "category": "men",
+      "image": "product_23.png",
+      "new_price": 95,
+      "old_price": 120.5,
+      "text": "Sporty meets stylish in this fitted bomber perfect for streetwear-inspired looks."
+    },
+    {
+      "id": "24",
+      "name": "Lightweight Structured Casual Jacket",
+      "category": "men",
+      "image": "product_24.png",
+      "new_price": 105,
+      "old_price": 110.5,
+      "text": "Lightweight yet structured, this jacket adds instant polish to any casual outfit."
+    },
+    {
+      "id": "25",
+      "name": "Bold Orange Colourblocked Kids Hoodie",
+      "category": "kid",
+      "image": "product_25.png",
+      "new_price": 850,
+      "old_price": 1200.5,
+      "text": "A bold orange hoodie with playful colourblocking — perfect for fun-filled days out."
+    },
+    {
+      "id": "26",
+      "name": "Cozy Soft Playtime Kids Hoodie",
+      "category": "kid",
+      "image": "product_26.png",
+      "new_price": 185,
+      "old_price": 200.5,
+      "text": "Soft, cozy, and built for play — this hoodie keeps kids stylish and snug all day long."
+    },
+    {
+      "id": "27",
+      "name": "Bright Breathable Kids Hoodie",
+      "category": "kid",
+      "image": "product_27.png",
+      "new_price": 50,
+      "old_price": 120.5,
+      "text": "Bright and breathable, this hoodie brings energy to every adventure and outing."
+    },
+    {
+      "id": "28",
+      "name": "Comfort Vibrant Kids Hoodie",
+      "category": "kid",
+      "image": "product_28.png",
+      "new_price": 85,
+      "old_price": 120.5,
+      "text": "Comfort meets vibrant design in this hoodie built for all-day wear and fun."
+    },
+    {
+      "id": "29",
+      "name": "Colorful Sporty Kids Sweatshirt",
+      "category": "kid",
+      "image": "product_29.png",
+      "new_price": 70,
+      "old_price": 120.5,
+      "text": "Add a pop of color to your child’s outfit with this comfy, sporty sweatshirt."
+    },
+    {
+      "id": "30",
+      "name": "Warm School-Ready Kids Hoodie",
+      "category": "kid",
+      "image": "product_30.png",
+      "new_price": 115,
+      "old_price": 150.5,
+      "text": "This hoodie is warm, easy to wear, and cool enough for school or weekend fun."
+    },
+    {
+      "id": "31",
+      "name": "Active Warmth Kids Hoodie",
+      "category": "kid",
+      "image": "product_31.png",
+      "new_price": 175,
+      "old_price": 190.5,
+      "text": "Designed for movement and warmth, this hoodie is perfect for active boys."
+    },
+    {
+      "id": "32",
+      "name": "Energetic Stylish Kids Hoodie",
+      "category": "kid",
+      "image": "product_32.png",
+      "new_price": 75,
+      "old_price": 120.5,
+      "text": "An energetic mix of style and comfort — this hoodie is made for fun and freedom."
+    },
+    {
+      "id": "33",
+      "name": "Bright Orange Hooded Kids Sweatshirt",
+      "category": "kid",
+      "image": "product_33.png",
+      "new_price": 100,
+      "old_price": 120.5,
+      "text": "Bright orange tones and a hooded design make this sweatshirt stand out from the rest."
+    },
+    {
+      "id": "34",
+      "name": "Durable Soft Kids Hoodie",
+      "category": "kid",
+      "image": "product_34.png",
+      "new_price": 85,
+      "old_price": 120.5,
+      "text": "Built to last and super soft, this hoodie is a kid-approved favorite for any season."
+    },
+    {
+      "id": "35",
+      "name": "Cozy Colorful Kids Hoodie",
+      "category": "kid",
+      "image": "product_35.png",
+      "new_price": 95,
+      "old_price": 120.5,
+      "text": "Durable, colorful, and ultra-cozy — this hoodie is a win for style and warmth."
+    },
+    {
+      "id": "36",
+      "name": "Cool Casual Playful Kids Hoodie",
+      "category": "kid",
+      "image": "product_36.png",
+      "new_price": 90,
+      "old_price": 120.5,
+      "text": "Keep it cool and casual with this playful hoodie that pairs well with anything."
+    },
+    {
+      "id": "37",
+      "name": "Elegant Light Brown Kids Gown",
+      "category": "kid",
+      "image": "product_37.png",
+      "new_price": 2499.98,
+      "old_price": 5000,
+      "text": "A light brown gown is an elegant dress in a soft, warm brown shade. It often features flowing fabric, flattering cuts like A-line or sheath, and can be styled for both casual and formal occasions."
+    }
+  ]
+}

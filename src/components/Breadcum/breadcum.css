@@ -1,0 +1,37 @@
+.Breadcum_div {
+  padding: 10px 35px;
+  background-color: #fafafa;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 1rem;
+  color: #292525;
+  user-select: none;
+  font-weight: 500;
+}
+
+.breducum {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.breducum img {
+  width: 12px;
+  height: 12px;
+  object-fit: contain;
+  margin: 0 5px;
+  filter: grayscale(60%);
+  user-select: none;
+}
+
+.breducum > *:not(img) {
+  color: #0071a1;
+  font-weight: 600;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.breducum > *:not(img):hover {
+  color: #004e70;
+  text-decoration: underline;
+}
